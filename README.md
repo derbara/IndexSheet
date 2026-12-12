@@ -15,21 +15,20 @@ C# / .NET 10, Avalonia (macOS, Windows, Linux), Magick.NET (png, jpeg, tiff, hei
 
 F1 — справка (на MacBook: fn+F1).
 
-## Проверка перед сдачей
-Добавить папку; сменить сортировку и раскладку; масштаб; сохранить и открыть JSON; экспорт; вставить из буфера в «Просмотр».
 
-## Командная строка 
-# справка
-dotnet run --project IndexSheet.Gui -- --help
 
-# лист из 4 колонок без открытия окна
-dotnet run --project IndexSheet.Gui -- ~/Pictures/test --cols 4 --captions --out index.png
+# Командная строка 
+## справка
+    dotnet run --project IndexSheet.Gui -- --help
 
-# сохранить настройки и тут же сделать картинку
-dotnet run --project IndexSheet.Gui -- ~/Pictures/test --rows 2 --save-state state.json --out rows.jpg
+## лист из 4 колонок без открытия окна
+    dotnet run --project IndexSheet.Gui -- ~/Pictures/test --cols 4 --captions --out index.png
 
-# повторить по сохранённому состоянию
-dotnet run --project IndexSheet.Gui -- --state state.json --out again.png
+## сохранить настройки и тут же сделать картинку
+    dotnet run --project IndexSheet.Gui -- ~/Pictures/test --rows 2 --save-state state.json --out rows.jpg
 
-# открыть окно с уже загруженными картинками
-dotnet run --project IndexSheet.Gui -- ~/Pictures/test
+## повторить по сохранённому состоянию
+    dotnet run --project IndexSheet.Gui -- --state state.json --out again.png
+
+## открыть окно с уже загруженными картинками
+    dotnet run --project IndexSheet.Gui -- ~/Pictures/test
