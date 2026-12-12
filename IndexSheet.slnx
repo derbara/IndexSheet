@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="IndexSheet.Core/IndexSheet.Core.csproj" />
+  <Project Path="IndexSheet.Gui/IndexSheet.Gui.csproj" />
+</Solution>
