@@ -1,5 +1,5 @@
 namespace IndexSheet.Core;
-
+//превращает текст из терминала в готовый SheetProject
 public sealed record CommandLine(SheetProject Project, string? Output, bool Copy, bool Help) // класс для хранения параметров командной строки, включая проект, путь к выходному файлу, флаг копирования в буфер обмена и флаг помощи
 {
     public const string Usage = """

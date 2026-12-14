@@ -2,8 +2,8 @@ using System.Text.Json;
 using System.Text.Json.Serialization;
 namespace IndexSheet.Core;
 
-public enum FlowMode { Columns, Rows }
-public enum SortMode { Manual, Name, Date, Size }
+public enum FlowMode { Columns, Rows } // режим заполнения сетки: по колонкам или по рядам
+public enum SortMode { Manual, Name, Date, Size } // режим сортировки файлов: вручную, по имени, по дате или по размеру
 
 public sealed class SheetSettings // класс для хранения настроек листа
 {
