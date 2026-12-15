@@ -1,3 +1,4 @@
+#Комар Ярослава, гр. 241-3211
 # IndexSheet — индекс-картинка из набора изображений
 
 C# / .NET 10, Avalonia (macOS, Windows, Linux), Magick.NET (png, jpeg, tiff, heic и др.).
